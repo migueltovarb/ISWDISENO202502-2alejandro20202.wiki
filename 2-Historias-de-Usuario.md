@@ -7,26 +7,26 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 
 | **ID** | **Historia de Usuario** |
 |:-------|:------------------------|
-| HU-1 | Registro de usuario |
-| HU-2 | Inicio de sesión |
-| HU-3 | Visualizar menú |
-| HU-4 | Filtrar productos |
-| HU-5 | Realizar pedido |
-| HU-6 | Editar pedido |
-| HU-7 | Carrito de compras |
-| HU-8 | Confirmar pedido |
-| HU-9 | Pago en línea |
-| HU-10 | Seguimiento de pedido |
-| HU-11 | Notificaciones |
-| HU-12 | Recolección |
-| HU-13 | Promociones |
-| HU-14 | Historial |
-| HU-15 | Visualizar pedidos (empleado) |
-| HU-16 | Actualizar estado |
-| HU-17 | Enviar notificación |
-| HU-18 | Gestionar menú |
-| HU-19 | Gestionar promociones |
-| HU-20 | Reportes |
+| HU-001 | Registro de usuario |
+| HU-002 | Inicio de sesión |
+| HU-003 | Visualizar menú |
+| HU-004 | Filtrar productos |
+| HU-005 | Realizar pedido |
+| HU-006 | Editar pedido |
+| HU-007 | Carrito de compras |
+| HU-008 | Confirmar pedido |
+| HU-009 | Pago en línea |
+| HU-010 | Seguimiento de pedido |
+| HU-011 | Notificaciones |
+| HU-012 | Recolección |
+| HU-013 | Promociones |
+| HU-014 | Historial |
+| HU-015 | Visualizar pedidos (empleado) |
+| HU-016 | Actualizar estado |
+| HU-017 | Enviar notificación |
+| HU-018 | Gestionar menú |
+| HU-019 | Gestionar promociones |
+| HU-020 | Reportes |
 
 
 ###  Notas adicionales
