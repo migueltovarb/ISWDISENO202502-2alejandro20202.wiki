@@ -7,8 +7,8 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 
 | **ID** | **Historia de Usuario** |
 |:-------|:------------------------|
-| [HU-001] | Registro de usuario |
-| HU-002 | Inicio de sesión |
+| HU-001 | Registro de usuario |
+| [HU-002](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/2) | Inicio de sesión |
 | HU-003 | Visualizar menú |
 | HU-004 | Filtrar productos |
 | HU-005 | Realizar pedido |
