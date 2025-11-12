@@ -3,13 +3,13 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 ## 2.1Módulo 1: Autenticación y Gestión de Usuarios
 ##  2.2Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
 
-### 📋 Historias de Usuario
+###  Historias de Usuario
 
 | **ID** | **Historia de Usuario** |
 |:-------|:------------------------|
-| HU-001 | Registro de usuario |
+| [HU-001](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/1) | Registro de usuario |
 | [HU-002](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/2) | Inicio de sesión |
-| HU-003 | Visualizar menú |
+| [HU-003](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/3) | Visualizar menú |
 | HU-004 | Filtrar productos |
 | HU-005 | Realizar pedido |
 | HU-006 | Editar pedido |
