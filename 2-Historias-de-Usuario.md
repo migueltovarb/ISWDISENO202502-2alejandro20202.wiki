@@ -22,7 +22,7 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 | [HU-013](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/13) | Promociones |
 | [HU-014](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/14) | Historial |
 | [HU-015](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/15) | Visualizar pedidos (empleado) |
-| [HU-016]() | Actualizar estado |
+| [HU-016](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/16) | Actualizar estado |
 | [HU-017](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/17) | Enviar notificación |
 | [HU-018](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/18) | Gestionar menú |
 | [HU-019](https://github.com/migueltovarb/ISWDISENO202502-2alejandro20202/issues/19) | Gestionar promociones |
