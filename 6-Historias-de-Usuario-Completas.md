@@ -1,4 +1,4 @@
-##  Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
+##  6.1Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
 
 | **ID** | **Módulo** | **Historia de Usuario** | **Descripción / Criterios de Aceptación** | **Prioridad** |
 |:-------:|:------------|:-------------------------|:-------------------------------------------|:--------------:|
@@ -21,7 +21,7 @@
 
 ---
 
-###  Notas adicionales
+###  6.2Notas adicionales
 - **Prioridad Alta** → Funcionalidad esencial para el MVP (mínimo producto viable).  
 - **Prioridad Media** → Mejora la experiencia del usuario o gestión.  
 - **Prioridad Baja** → Funcionalidad complementaria o administrativa.  
