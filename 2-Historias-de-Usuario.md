@@ -1,7 +1,7 @@
 Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 
-## Módulo 1: Autenticación y Gestión de Usuarios
-##  2.1Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
+## 2.1Módulo 1: Autenticación y Gestión de Usuarios
+##  2.2Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
 
 | **ID** | **Módulo** | **Historia de Usuario** | **Descripción / Criterios de Aceptación** | **Prioridad** |
 |:-------:|:------------|:-------------------------|:-------------------------------------------|:--------------:|
@@ -31,7 +31,7 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 Criterios de aceptación (ejemplos concretos)
 Criterios de aceptación (ejemplos concretos)
 
-# 2.2Criterios de aceptación (ejemplos concretos)
+# 2.3Criterios de aceptación (ejemplos concretos)
 
 * La creación de pedido devuelve un número de pedido y ETA válido en ≤ 2s.
 
