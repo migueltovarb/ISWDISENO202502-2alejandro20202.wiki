@@ -1,4 +1,4 @@
-##  Requerimientos Funcionales (RF)
+##  6.1Requerimientos Funcionales (RF)
 
 | **ID** | **Requerimiento Funcional** |
 |:-------|:------------------------------|
