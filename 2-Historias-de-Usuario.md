@@ -3,30 +3,30 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 ## 2.1Módulo 1: Autenticación y Gestión de Usuarios
 ##  2.2Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
 
-### Tabla de Módulos por Historia de Usuario
+### 📋 Historias de Usuario
 
-| **ID** | **Módulo del Sistema** |
+| **ID** | **Historia de Usuario** |
 |:-------|:------------------------|
-| HU-1 | Autenticación de Usuarios |
-| HU-2 | Autenticación de Usuarios |
-| HU-3 | Menú de Productos |
-| HU-4 | Menú de Productos |
-| HU-5 | Gestión de Pedidos |
-| HU-6 | Gestión de Pedidos |
-| HU-7 | Carrito de Compras |
-| HU-8 | Confirmación de Pedido |
-| HU-9 | Pago en Línea |
-| HU-10 | Seguimiento de Pedido |
+| HU-1 | Registro de usuario |
+| HU-2 | Inicio de sesión |
+| HU-3 | Visualizar menú |
+| HU-4 | Filtrar productos |
+| HU-5 | Realizar pedido |
+| HU-6 | Editar pedido |
+| HU-7 | Carrito de compras |
+| HU-8 | Confirmar pedido |
+| HU-9 | Pago en línea |
+| HU-10 | Seguimiento de pedido |
 | HU-11 | Notificaciones |
-| HU-12 | Recolección del Pedido |
-| HU-13 | Promociones y Fidelización |
-| HU-14 | Historial de Pedidos |
-| HU-15 | Gestión de Pedidos (Empleado) |
-| HU-16 | Gestión de Pedidos (Empleado) |
-| HU-17 | Notificaciones al Cliente |
-| HU-18 | Administración de Menú |
-| HU-19 | Administración de Promociones |
-| HU-20 | Reportes y Estadísticas |
+| HU-12 | Recolección |
+| HU-13 | Promociones |
+| HU-14 | Historial |
+| HU-15 | Visualizar pedidos (empleado) |
+| HU-16 | Actualizar estado |
+| HU-17 | Enviar notificación |
+| HU-18 | Gestionar menú |
+| HU-19 | Gestionar promociones |
+| HU-20 | Reportes |
 
 
 ###  Notas adicionales
