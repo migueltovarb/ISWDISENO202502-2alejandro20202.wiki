@@ -14,7 +14,7 @@
 
 <img width="786" height="714" alt="image" src="https://github.com/user-attachments/assets/af4d8097-2181-4613-8e91-b229c9071c0b" />
 
-# 2.5 Diagrama de clases
+# 2.5 Diagrama de contexto
 <img width="2178" height="237" alt="image" src="https://github.com/user-attachments/assets/84a9525e-ef64-43ef-9e32-a9575cf68c33" />
 
 # 2.6 Diagrama de Despliegue 
