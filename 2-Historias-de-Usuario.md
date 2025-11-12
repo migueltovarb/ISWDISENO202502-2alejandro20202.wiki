@@ -1,7 +1,7 @@
 Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 
 ## Módulo 1: Autenticación y Gestión de Usuarios
-## 🧾 Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
+##  Historias de Usuario – Sistema de Gestión de Pedidos para Cafetería
 
 | **ID** | **Módulo** | **Historia de Usuario** | **Descripción / Criterios de Aceptación** | **Prioridad** |
 |:-------:|:------------|:-------------------------|:-------------------------------------------|:--------------:|
@@ -24,7 +24,7 @@ Agrupo por módulos como en la imagen, pero adaptadas al caso concreto.
 
 ---
 
-### 🔍 Notas adicionales
+###  Notas adicionales
 - **Prioridad Alta** → Funcionalidad esencial para el MVP (mínimo producto viable).  
 - **Prioridad Media** → Mejora la experiencia del usuario o gestión.  
 - **Prioridad Baja** → Funcionalidad complementaria o administrativa.  
