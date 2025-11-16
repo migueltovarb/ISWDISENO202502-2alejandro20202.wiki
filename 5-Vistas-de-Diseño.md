@@ -17,5 +17,10 @@
 # 2.5 Diagrama de contexto
 <img width="2178" height="237" alt="image" src="https://github.com/user-attachments/assets/84a9525e-ef64-43ef-9e32-a9575cf68c33" />
 
-# 2.6 Diagrama de Despliegue 
-<img width="1416" height="510" alt="image" src="https://github.com/user-attachments/assets/22fb6c9f-048a-4ebc-94e8-940ae7365dea" />
+2.6 Diagrama de clases (Vista de Desarrollador)
+<img width="1031" height="625" alt="image" src="https://github.com/user-attachments/assets/6517ad59-ebd5-4d0d-a315-57df76644a4e" />
+
+# 2.7 Diagrama de Despliegue 
+<img width="814" height="610" alt="image" src="https://github.com/user-attachments/assets/559cf9be-eea4-4eaa-8f5c-424673925454" />
+
+
