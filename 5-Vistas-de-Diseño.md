@@ -1,6 +1,7 @@
 # 2.1 Diagrama de clases 
 
-<img width="973" height="815" alt="image" src="https://github.com/user-attachments/assets/71053dd0-27aa-42de-97c0-7e25ef6aaee2" />
+<img width="1277" height="1250" alt="image" src="https://github.com/user-attachments/assets/e61f61fb-c454-4e25-8db4-bfacec3d22c1" />
+
 
 ##  2.2 Diagrama de flujo 
 
@@ -12,10 +13,10 @@
 
 ##  2.4 Vista de Desarrollo (Lógica interna del software)
 
-<img width="786" height="714" alt="image" src="https://github.com/user-attachments/assets/af4d8097-2181-4613-8e91-b229c9071c0b" />
+<img width="1799" height="1076" alt="image" src="https://github.com/user-attachments/assets/9808e36e-6d61-4d6b-8cd1-1ee2fc213d38" />
 
 # 2.5 Diagrama de contexto
-<img width="2178" height="237" alt="image" src="https://github.com/user-attachments/assets/84a9525e-ef64-43ef-9e32-a9575cf68c33" />
+<img width="599" height="515" alt="image" src="https://github.com/user-attachments/assets/45d5f557-9aee-464b-b87c-623573d3bfb4" />
 
 2.6 Diagrama de clases (Vista de Desarrollador)
 <img width="1031" height="625" alt="image" src="https://github.com/user-attachments/assets/6517ad59-ebd5-4d0d-a315-57df76644a4e" />
