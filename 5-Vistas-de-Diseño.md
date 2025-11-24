@@ -15,7 +15,7 @@
 
 <img width="1799" height="1076" alt="image" src="https://github.com/user-attachments/assets/9808e36e-6d61-4d6b-8cd1-1ee2fc213d38" />
 
-# 2.5 Diagrama de contexto
+#  2.5 Diagrama de contexto
 <img width="599" height="515" alt="image" src="https://github.com/user-attachments/assets/45d5f557-9aee-464b-b87c-623573d3bfb4" />
 
 2.6 Diagrama de clases (Vista de Desarrollador)
